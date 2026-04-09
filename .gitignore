@@ -1,0 +1,11 @@
+# Archivos de autoguardado y temporales de MATLAB
+*.asv
+*.m~
+
+# Archivos de datos pesados (bórralo si por alguna razón sí necesitas subir archivos .mat)
+*.mat
+
+# Carpetas de caché y compilados
+slprj/
+sfprj/
+*.mex*
